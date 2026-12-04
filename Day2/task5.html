@@ -1,0 +1,398 @@
+<!-- objective
+Create a simple Course Information webpage and demonstrate different CSS selectors.
+
+Requirements
+Demonstrate the following selectors:
+
+Universal Selector *
+Element Selector p
+ID Selector #id
+Class Selector .class
+Grouping Selector h1, p
+Descendant Selector div p
+Child Selector div > p
+Adjacent Sibling Selector h2 + p
+General Sibling Selector h2 ~ p
+Attribute Selector input[type="text"]
+Pseudo-class selectors:
+:hover
+:focus
+:first-child
+:last-child
+:nth-child()
+Pseudo-elements:
+::first-letter
+::first-line
+::before
+::after
+Content
+Include:
+
+Course heading
+Course descriptions
+Course list
+Student details
+Registration inputs
+Buttons
+Links
+Submission
+CSS-Tasks/
+│
+├── task-1-text-properties-colors.html
+└── task-2-css-selectors.html
+Focus: Practice CSS text properties, color values, and all major CSS selectors using simple HTML + CSS. -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Course Information Portal</title>
+
+    <style>
+
+        /* 1. Universal Selector */
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f2f6fc;
+            margin: 20px;
+            color: #333333;
+        }
+
+        /* 2. Element Selector */
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* 3. ID Selector */
+        #main-heading {
+            color: #123c69;
+            text-align: center;
+        }
+
+        /* 4. Class Selector */
+        .highlight {
+            color: #087f5b;
+            font-weight: bold;
+        }
+
+        /* 5. Grouping Selector */
+        h1, p {
+            letter-spacing: 0.3px;
+        }
+
+        /* 6. Descendant Selector */
+        .course-box p {
+            color: #444444;
+        }
+
+        /* 7. Child Selector */
+        .course-box > p {
+            background-color: #e3f2fd;
+            padding: 10px;
+        }
+
+        /* 8. Adjacent Sibling Selector */
+        h2 + p {
+            color: #d35400;
+            font-weight: bold;
+        }
+
+        /* 9. General Sibling Selector */
+        h2 ~ p {
+            font-style: italic;
+        }
+
+        /* 10. Attribute Selector */
+        input[type="text"] {
+            border: 2px solid #2874a6;
+            padding: 10px;
+            width: 100%;
+        }
+
+        /* 11. Pseudo-class Selectors */
+
+        button:hover {
+            background-color: #145a32;
+            cursor: pointer;
+        }
+
+        input:focus {
+            background-color: #fff9db;
+            outline: 2px solid #2874a6;
+        }
+
+        li:first-child {
+            color: green;
+            font-weight: bold;
+        }
+
+        li:last-child {
+            color: red;
+            font-weight: bold;
+        }
+
+        li:nth-child(2) {
+            background-color: #d6eaf8;
+        }
+
+        /* 12. Pseudo-elements */
+
+        .description::first-letter {
+            font-size: 30px;
+            color: #e67e22;
+            font-weight: bold;
+        }
+
+        .description::first-line {
+            font-weight: bold;
+        }
+
+        .course-box h2::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        .course-box h2::after {
+            content: " ✓";
+            color: green;
+        }
+
+        /* Additional Styling */
+
+        header {
+            background-color: #dce9f7;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        section {
+            background-color: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            border: 1px solid #cccccc;
+        }
+
+        .course-box {
+            border: 1px solid #b0c4de;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+
+        input, select, textarea {
+            margin: 8px 0 15px;
+            padding: 10px;
+        }
+
+        input[type="email"],
+        input[type="number"],
+        select,
+        textarea {
+            width: 100%;
+            border: 1px solid #999999;
+            border-radius: 5px;
+        }
+
+        button {
+            background-color: #2874a6;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        a {
+            color: #1565c0;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #dce9f7;
+            padding: 15px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1 id="main-heading">COURSE INFORMATION PORTAL</h1>
+        <p style="text-align:center;">
+            Learn New Skills and Build Your Future!
+        </p>
+    </header>
+
+    <!-- Course Introduction -->
+    <section>
+        <h2>About Our Courses</h2>
+
+        <p class="description">
+            Welcome to our Course Information Portal.
+            We provide professional training programs to help
+            students develop technical and programming skills.
+        </p>
+
+        <p>
+            Our courses are designed for beginners and advanced students.
+        </p>
+    </section>
+
+    <!-- Course Details -->
+    <section class="course-box">
+
+        <h2>Java Programming</h2>
+
+        <p>
+            Java is a popular object-oriented programming language.
+            It is used for software and application development.
+        </p>
+
+        <p class="highlight">
+            Duration: 3 Months
+        </p>
+
+        <p>Level: Beginner to Advanced</p>
+
+    </section>
+
+    <section class="course-box">
+
+        <h2>Python Programming</h2>
+
+        <p>
+            Python is an easy-to-learn programming language
+            used in AI, Machine Learning and Data Science.
+        </p>
+
+        <p class="highlight">
+            Duration: 2 Months
+        </p>
+
+        <p>Level: Beginner to Advanced</p>
+
+    </section>
+
+    <section class="course-box">
+
+        <h2>Web Development</h2>
+
+        <p>
+            Learn HTML, CSS and JavaScript to create
+            attractive and responsive websites.
+        </p>
+
+        <p class="highlight">
+            Duration: 4 Months
+        </p>
+
+        <p>Level: Beginner to Advanced</p>
+
+    </section>
+
+    <!-- Course List -->
+    <section>
+        <h2>Available Courses</h2>
+
+        <ul>
+            <li>Java Programming</li>
+            <li>Python Programming</li>
+            <li>Web Development</li>
+            <li>Data Science</li>
+            <li>Artificial Intelligence</li>
+        </ul>
+    </section>
+
+    <!-- Student Details -->
+    <section>
+        <h2>Student Details</h2>
+
+        <p>Enter your details to explore our courses.</p>
+
+        <form>
+
+            <label for="name">Student Name:</label><br>
+            <input type="text" id="name" name="name"
+                   placeholder="Enter your name" required>
+            <br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email" required>
+            <br>
+
+            <label for="age">Age:</label><br>
+            <input type="number" id="age" name="age"
+                   placeholder="Enter your age">
+            <br>
+
+            <label for="select-course">Select Course:</label><br>
+            <select id="select-course" name="course">
+                <option value="">Choose a course</option>
+                <option value="java">Java Programming</option>
+                <option value="python">Python Programming</option>
+                <option value="web">Web Development</option>
+                <option value="datascience">Data Science</option>
+            </select>
+            <br>
+
+            <label for="message">Your Message:</label><br>
+            <textarea id="message" name="message"
+                      rows="4" placeholder="Enter your message"></textarea>
+            <br><br>
+
+            <button type="submit">Register Now</button>
+            <button type="reset">Reset</button>
+
+        </form>
+    </section>
+
+    <!-- Useful Links -->
+    <section>
+        <h2>Useful Learning Links</h2>
+
+        <p>
+            Learn HTML:
+            <a href="https://www.w3schools.com/html/">
+                HTML Tutorial
+            </a>
+        </p>
+
+        <p>
+            Learn CSS:
+            <a href="https://www.w3schools.com/css/">
+                CSS Tutorial
+            </a>
+        </p>
+
+        <p>
+            Learn Java:
+            <a href="https://www.w3schools.com/java/">
+                Java Tutorial
+            </a>
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p><b>Thank You for Visiting Our Course Portal!</b></p>
+        <p>Course Information Portal | CSS Task 2</p>
+    </footer>
+
+</body>
+</html>

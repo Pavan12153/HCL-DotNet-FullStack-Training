@@ -1,0 +1,113 @@
+<!--Objective
+Create a real-world HTML table that demonstrates rows, columns, table headings, table body, table footer, row/column merging, column grouping, and images.
+
+Requirements
+Create a new HTML page for Task 2.
+
+Build a table for a realistic scenario such as a Student Course Enrollment or Product Catalog.
+
+The table must include:
+
+Table heading
+
+Use <thead>
+Include appropriate column headings.
+Table body
+
+Use <tbody>
+Add multiple records/rows.
+Table footer
+
+Use <tfoot>
+Display information such as total students, total products, total price, etc.
+Merge rows
+
+Use rowspan wherever appropriate.
+Merge columns
+
+Use colspan wherever appropriate.
+Group columns
+
+Use <colgroup> and <col> to demonstrate column grouping.
+Images inside table cells
+
+Include a few relevant images inside <td> cells.
+Example: course/product images.
+Use meaningful table data instead of random values.
+
+Example Scenario
+Create a College Course Information Table containing:
+
+Course image
+Course name
+Course code
+Faculty
+Duration
+Mode
+Fees
+Total enrolled students
+Use rowspan and colspan to create a properly structured table.
+
+Expected Outcome
+The webpage should demonstrate how HTML tables can be used to represent structured real-world data, including merged rows, merged columns, grouped columns, and images.-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task2</title>
+</head>
+<body>
+    <h1>College Course Information</h1>
+    <table border="1" cellspacing="0" cellpadding="10">
+        <colgroup>
+            <col span="1" style="background-color: #f2f2f2;">
+            <col span="1" style="background-color: #e6f7ff;">
+            <col span="1" style="background-color: #f9f9f9;">
+            <col span="1" style="background-color: #e6ffe6;">
+            <col span="1" style="background-color: #fff0e6;">
+            <col span="1" style="background-color: #f2f2f2;">
+        </colgroup>
+        <thead>
+            <tr>
+                <th rowspan="2">Course Image</th>
+                <th rowspan="2">Course Name</th>
+                <th rowspan="2">Course Code</th>
+                <th rowspan="2">Faculty</th>
+                <th colspan="2">Details</th>
+            </tr>
+            <tr>
+                <th>Duration</th>
+                <th>Mode</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><img src="course1.jpg" alt="Course 1" width="100"></td>
+                <td>Introduction to Programming</td>
+                <td>CS101</td>
+                <td>Pardhu</td>
+                <td>12 weeks</td>
+                <td>Online</td>
+            </tr>
+            <tr>
+                <td><img src="course2.jpg" alt="Course 2" width="100"></td>
+                <td>Web Development Basics</td>
+                <td>CS102</td>
+                <td>Satya</td>
+                <td>10 weeks</td>
+                <td>In-person</td>
+            </tr>
+            <!-- Add more rows as needed -->
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="4">Total Enrolled Students:</td>
+                <td colspan="2">150</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>
