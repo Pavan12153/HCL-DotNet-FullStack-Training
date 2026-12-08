@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home Page</title>
+</head>
+<body>
+
+    <h1 id="welcome"></h1>
+
+    <script>
+        let username = localStorage.getItem("username");
+
+        if (username) {
+            document.getElementById("welcome").textContent =
+                "Welcome " + username;
+        } else {
+            document.getElementById("welcome").textContent =
+                "Welcome Guest";
+        }
+    </script>
+
+</body>
+</html>
